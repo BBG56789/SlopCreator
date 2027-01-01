@@ -171,7 +171,7 @@ function eyesTab(e) {
               soundStart: "scale_down",
               soundEnd: "scale_up",
               min: 0,
-              max: 7,
+              max: 14,
               part: 1,
               label: e.useAccessibility ? translate("Scale") : void 0,
               preSelectCallback(t) {
