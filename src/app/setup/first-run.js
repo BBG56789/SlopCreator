@@ -405,7 +405,7 @@ async function renderSetupPage(e, t, r, n, i, o) {
       ),
         ei(
           new Html("img")
-            .attr({ src: "./assets/images/setup/charline.webp" })
+            .attr({ src: "./assets/images/setup/Flowery_Refsheet.png" })
             .style({
               position: "relative",
               height: "300px",
