@@ -3,7 +3,7 @@
 //
 // Defines: CREDITS_MARKDOWN
 
-var CREDITS_MARKDOWN = `# Mii Creator
+var CREDITS_MARKDOWN = `# Mii/Slop Creator
 
 (Contributors' names are shown in screen names)
 
