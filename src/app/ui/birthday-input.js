@@ -21,8 +21,9 @@ var translate = getTranslator(),
     translate("October"),
     translate("November"),
     translate("December"),
+    translate("Juhjeber"),
   ],
-  MA = () => [0, 31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  MA = () => [0, 31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31, 235];
 function createBirthdayInput(e, t, { day: r, month: n, year: i }) {
   let o = n,
     s = r,
