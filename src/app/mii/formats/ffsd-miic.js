@@ -499,7 +499,7 @@ var MII_FIELD_LIMITS = {
   eyeAspect: { type: 0, default: 3, min: 0, max: 6 },
   eyeColor: { type: 0, default: 8, min: 0, max: 254 },
   eyeRotate: { type: 0, default: 4, min: 0, max: 7 },
-  eyeScale: { type: 0, default: 4, min: 0, max: 7 },
+  eyeScale: { type: 0, default: 4, min: 0, max: 14 },
   eyeSclera:{type:0,default:0,min:0,max:3},
   eyeType: { type: 0, default: 2, min: 0, max: 59 },
   eyeX: { type: 0, default: 2, min: 0, max: 12 },
