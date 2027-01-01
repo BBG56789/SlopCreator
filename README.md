@@ -1,6 +1,6 @@
 # Slop Creator (open source)
 
-Mii creator fork that's absolute slop of whatever ideas i throw in here
+Mii creator fork that's absolute slop of whatever ideas I throw in here (limit edits, models I grab from the Roblox Marketplace, etc)
 
 ## Credits and licences
 
