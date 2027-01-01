@@ -547,7 +547,7 @@ var MII_FIELD_LIMITS = {
   regionMove: { type: 0, default: 0, min: 0, max: 255 },
   authorId: { type: 2, default: [0, 0, 0, 0, 0, 0, 0, 0], size: 8, min: 0, max: 255 },
   birthDay: { type: 0, default: 0, min: 0, max: 9999 },
-  birthMonth: { type: 0, default: 0, min: 0, max: 13 },
+  birthMonth: { type: 0, default: 0, min: 0, max: 9999 },
   birthYear: { type: 0, default: 0, min: 0, max: 9999 },
   createId: { type: 2, default: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], size: 10, min: 0, max: 255 },
   facePaintColor: { type: 0, default: -1, min: -1, max: 99 },
