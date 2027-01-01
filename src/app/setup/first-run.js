@@ -394,8 +394,9 @@ async function renderSetupPage(e, t, r, n, i, o) {
     case 0: {
       (await transitionSetupPage(o),
         kr.content.style({ overflow: "clip" }),
-        ei(new Html("h2").text(s("Welcome to Mii Creator"))),
-        ei(new Html("span").text(s("Let's get you set up and ready to go!"))));
+        ei(new Html("h2").text(s("Welcome to the sloppiest creator"))),
+        ei(new Html("h1").text(s("you'll never see this again unless you decide to for some reason do this again"))),
+        ei(new Html("span").text(s("this project sucks ass and is full of random bullshit"))));
       let a = null;
       (ei(
         createNextButton(() => {
