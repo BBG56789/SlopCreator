@@ -7,6 +7,10 @@ var CREDITS_MARKDOWN = `# Mii Creator
 
 (Contributors' names are shown in screen names)
 
+## Kris / Ralseiest
+added all the slop features
+
+
 ## Austin / kat21 \uD83D\uDC7B
 
 Lead Programmer, does the overwhelming majority of the app's development.
